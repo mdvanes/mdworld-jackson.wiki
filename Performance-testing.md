@@ -28,4 +28,8 @@ Run locally without performance optimization (one resolution, full-size PNG, no 
 
 Overview with only cover images, no text, Webp, one resolution, no lazy loading: *69 / FMP 4820ms* (property size images 3660ms, offscreen images 2060ms)
 
+Overview normal with 2 sizes webp & jpg
+Performance Index 67
+FMP 4900ms
+
 
