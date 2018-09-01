@@ -9,6 +9,20 @@
 # Results
 
 ## Initial results
+
+### Prod results
+
+Initial score (before any performance optimizations) on production:
+Performance Index 40
+First Meaningful Paint 5340ms
+
+Score with jpg/webp & multiple sizes on production:
+Performance Index 64
+First Meaningful Paint 5210ms
+Most important opportunity: offscreen images, so focus on lazy loading 
+
+### Local results
+
 Old results (source https://github.com/mdvanes/mdworld-jackson/issues/13)
 
 * App scores low on performance audit with Lighthouse. Score 42 with first meaningful paint after 4960 ms
