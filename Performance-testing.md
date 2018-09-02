@@ -21,6 +21,10 @@ Performance Index 64
 First Meaningful Paint 5210ms
 Most important opportunity: offscreen images, so focus on lazy loading 
 
+Score with LazyCard v1 on production:
+Performance Index 89
+First Meaningful Paint 1670ms
+
 ### Local results
 
 Old results (source https://github.com/mdvanes/mdworld-jackson/issues/13)
